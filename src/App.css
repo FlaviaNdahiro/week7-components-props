@@ -182,3 +182,79 @@
     border-right-color: var(--border);
   }
 }
+
+/* StatusBadge component */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.status-online {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.status-online .status-dot {
+  background: #16a34a;
+}
+
+.status-offline {
+  color: #475569;
+  background: #e2e8f0;
+}
+
+.status-offline .status-dot {
+  background: #64748b;
+}
+
+.status-busy {
+  color: #9a3412;
+  background: #ffedd5;
+}
+
+.status-busy .status-dot {
+  background: #ea580c;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  text-align: left;
+}
+
+.app h1 {
+  color: #172554;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.app > p {
+  color: #64748b;
+}
+
+.demo-section {
+  margin-top: 35px;
+  padding: 24px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.status-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
