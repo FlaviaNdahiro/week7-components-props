@@ -4,19 +4,25 @@ import StatusBadge from "./components/StatusBadge";
 import Panel from "./components/Panel";
 import MemberGrid from "./components/MemberGrid";
 import SearchBar from "./components/SearchBar";
+import StatusFilter from "./components/StatusFilter";
 import teamMembers from "./data/teamMembers";
 
 function App() {
   const [searchTerm, setSearchTerm] = useState("");
+  const [selectedStatus, setSelectedStatus] = useState("all");
 
   const filteredMembers = teamMembers.filter((member) => {
     const searchValue = searchTerm.toLowerCase();
 
-    return (
+    const matchesSearch =
       member.name.toLowerCase().includes(searchValue) ||
       member.role.toLowerCase().includes(searchValue) ||
-      member.email.toLowerCase().includes(searchValue)
-    );
+      member.email.toLowerCase().includes(searchValue);
+
+    const matchesStatus =
+      selectedStatus === "all" || member.status === selectedStatus;
+
+    return matchesSearch && matchesStatus;
   });
 
   return (
@@ -36,6 +42,11 @@ function App() {
         <SearchBar
           searchTerm={searchTerm}
           onSearchChange={setSearchTerm}
+        />
+
+        <StatusFilter
+          selectedStatus={selectedStatus}
+          onStatusChange={setSelectedStatus}
         />
 
         <MemberGrid members={filteredMembers} />
