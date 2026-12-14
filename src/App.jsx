@@ -5,6 +5,7 @@ import Panel from "./components/Panel";
 import MemberGrid from "./components/MemberGrid";
 import SearchBar from "./components/SearchBar";
 import StatusFilter from "./components/StatusFilter";
+import MemberCount from "./components/MemberCount";
 import teamMembers from "./data/teamMembers";
 
 function App() {
@@ -48,6 +49,8 @@ function App() {
           selectedStatus={selectedStatus}
           onStatusChange={setSelectedStatus}
         />
+
+        <MemberCount count={filteredMembers.length} />
 
         <MemberGrid members={filteredMembers} />
       </Panel>

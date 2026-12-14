@@ -377,3 +377,9 @@
   outline: 2px solid #646cff;
   outline-offset: 2px;
 }
+.member-count {
+  margin-bottom: 16px;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 600;
+}
