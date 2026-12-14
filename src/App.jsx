@@ -1,7 +1,8 @@
 ﻿import "./App.css";
 import StatusBadge from "./components/StatusBadge";
 import Panel from "./components/Panel";
-import MemberCard from "./components/MemberCard";
+import MemberGrid from "./components/MemberGrid";
+import teamMembers from "./data/teamMembers";
 
 function App() {
   return (
@@ -18,31 +19,7 @@ function App() {
       </Panel>
 
       <Panel title="Team Members">
-        <div className="member-grid">
-          <MemberCard
-            name="Alice Johnson"
-            role="Frontend Developer"
-            email="alice@example.com"
-            status="online"
-            avatar="AJ"
-          />
-
-          <MemberCard
-            name="Brian Smith"
-            role="Backend Developer"
-            email="brian@example.com"
-            status="busy"
-            avatar="BS"
-          />
-
-          <MemberCard
-            name="Clara Davis"
-            role="UI/UX Designer"
-            email="clara@example.com"
-            status="offline"
-            avatar="CD"
-          />
-        </div>
+        <MemberGrid members={teamMembers} />
       </Panel>
     </main>
   );
