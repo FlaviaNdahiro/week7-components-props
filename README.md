@@ -1,16 +1,72 @@
-# React + Vite
+﻿# Week 7: Components & Props
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Team Directory application built with React 19 and Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Reusable React components
+- Online, offline, and busy status badges
+- Component composition using children props
+- Search by name, role, or email
+- Filter team members by status
+- Dynamic member count
+- Empty state when no members match
+- Responsive design
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- ESLint
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- src/components/MemberCard.jsx
+- src/components/MemberCount.jsx
+- src/components/MemberGrid.jsx
+- src/components/Panel.jsx
+- src/components/SearchBar.jsx
+- src/components/StatusBadge.jsx
+- src/components/StatusFilter.jsx
+- src/data/teamMembers.js
+- src/App.jsx
+- src/App.css
+- src/index.css
+- src/main.jsx
+
+## Getting Started
+
+Run npm install to install dependencies.
+
+Run npm run dev to start the development server.
+
+## Available Scripts
+
+- npm run dev: Start the development server
+- npm run build: Create a production build
+- npm run lint: Run ESLint
+- npm run preview: Preview the production build
+
+## React Concepts Demonstrated
+
+- Functional components
+- Props and prop destructuring
+- Children props
+- Callback props
+- Spread syntax
+- Rendering lists with map()
+- Filtering data with filter()
+- React useState
+- Stable list keys
+
+## Author
+
+Flavia Ndahiro
+
+GitHub: https://github.com/FlaviaNdahiro
+
+## License
+
+Created for educational purposes.
