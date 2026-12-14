@@ -1,10 +1,24 @@
-﻿import "./App.css";
+﻿import { useState } from "react";
+import "./App.css";
 import StatusBadge from "./components/StatusBadge";
 import Panel from "./components/Panel";
 import MemberGrid from "./components/MemberGrid";
+import SearchBar from "./components/SearchBar";
 import teamMembers from "./data/teamMembers";
 
 function App() {
+  const [searchTerm, setSearchTerm] = useState("");
+
+  const filteredMembers = teamMembers.filter((member) => {
+    const searchValue = searchTerm.toLowerCase();
+
+    return (
+      member.name.toLowerCase().includes(searchValue) ||
+      member.role.toLowerCase().includes(searchValue) ||
+      member.email.toLowerCase().includes(searchValue)
+    );
+  });
+
   return (
     <main className="app">
       <h1>Week 7: Components & Props</h1>
@@ -19,7 +33,12 @@ function App() {
       </Panel>
 
       <Panel title="Team Members">
-        <MemberGrid members={teamMembers} />
+        <SearchBar
+          searchTerm={searchTerm}
+          onSearchChange={setSearchTerm}
+        />
+
+        <MemberGrid members={filteredMembers} />
       </Panel>
     </main>
   );
