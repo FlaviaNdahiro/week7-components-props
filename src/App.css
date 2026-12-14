@@ -278,3 +278,46 @@
 .panel-content {
   color: #475569;
 }
+
+/* MemberCard component */
+.member-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.member-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #1e40af;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.member-info h3 {
+  margin: 0 0 4px;
+  color: #172554;
+  font-size: 17px;
+}
+
+.member-role,
+.member-email {
+  margin: 3px 0 8px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
